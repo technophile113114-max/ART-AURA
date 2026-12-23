@@ -1,0 +1,679 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Aura | Signs, Gifts and Printing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+
+    <style>
+
+/* ART AURA WATERMARK */
+.watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 450px;
+    opacity: 0.16;
+    pointer-events: none;
+    z-index: 0;
+    mix-blend-mode: screen;
+}
+
+.watermark img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+body > *:not(.watermark) {
+    position: relative;
+    z-index: 1;
+}
+
+        /* ===== COLORS (yahan se rang badlo) ===== */
+        :root {
+            --bg: #15110d;
+            --panel: #211b14;
+            --gold: #d9a84e;
+            --text: #f6eedf;
+            --mute: #bcae97;
+        }
+
+        /* ===== GENERAL ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: Jost, sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: Marcellus, serif;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        a {
+            color: var(--gold);
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 20px 7%;
+        }
+
+        .logo {
+            font-size: 30px;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav a {
+            margin-left: 20px;
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        /* ===== HOME ===== */
+        #home {
+            text-align: center;
+            padding: 90px 7%;
+            background: radial-gradient(ellipse, #3a2a12, transparent 65%);
+        }
+
+        #home h1 {
+            font-size: clamp(42px, 8vw, 86px);
+            text-shadow: 0 0 8px #ffcf6e, 0 0 36px #c8861f;
+        }
+
+        #home p {
+            max-width: 560px;
+            margin: 22px auto 32px;
+            color: var(--mute);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--gold);
+            color: #1a1206;
+            border: none;
+            padding: 13px 28px;
+            font-size: 16px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            padding: 60px 7%;
+        }
+
+        section h2 {
+            font-size: 38px;
+            margin-bottom: 28px;
+        }
+
+        /* ===== SERVICE CARDS ===== */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: var(--panel);
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 18px;
+        }
+
+        .card img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .card h3,
+        .card p,
+        .card a {
+            display: block;
+            margin: 12px 18px 0;
+        }
+
+        /* ===== CONTACT FORM ===== */
+        input,
+        select,
+        textarea {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin-bottom: 12px;
+            padding: 13px;
+            background: var(--panel);
+            color: var(--text);
+            border: 1px solid #54452c;
+            font: inherit;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--mute);
+        }
+
+
+/* ===== PREMIUM ART AURA DESIGN ===== */
+
+/* Smooth animations */
+* {
+    transition: all 0.3s ease;
+}
+
+/* Navbar */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(21, 17, 13, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #d9a84e55;
+}
+
+.logo {
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    color: var(--gold);
+    background: #d9a84e22;
+    transform: translateY(-3px);
+}
+
+/* Hero section */
+#home {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle at center, #604419, #15110d 70%);
+}
+
+#home h1 {
+    letter-spacing: 2px;
+    animation: appear 1.2s ease;
+}
+
+#home p {
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+/* Golden buttons */
+.btn {
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 15px #d9a84e55;
+}
+
+.btn:hover {
+    background: #ffe09a;
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #d9a84e99;
+}
+
+/* Section headings */
+section h2 {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+/* Service cards */
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #d9a84e33;
+    box-shadow: 0 8px 25px #00000055;
+    transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px #d9a84e33;
+    border-color: var(--gold);
+}
+
+.card img {
+    display: block;
+    transition: transform 0.5s;
+}
+
+.card:hover img {
+    transform: scale(1.07);
+}
+
+.card h3 {
+    color: var(--gold);
+    font-size: 22px;
+}
+
+.card p {
+    color: var(--mute);
+    min-height: 55px;
+}
+
+.card a {
+    display: inline-block;
+    padding: 9px 16px;
+    background: #d9a84e;
+    color: #15110d;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background: #ffe09a;
+    transform: scale(1.04);
+}
+
+/* Contact form */
+input, select, textarea {
+    border-radius: 9px;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 10px #d9a84e55;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #d9a84e55;
+    background: #100d0a;
+}
+
+/* Animation */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile design */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 4px;
+        font-size: 14px;
+    }
+
+    #home {
+        padding: 65px 5%;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    .watermark {
+        font-size: 42px;
+    }
+}
+
+
+
+.developer {
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+    color: var(--mute);
+    font-size: 14px;
+    border-top: 1px solid rgba(217, 168, 78, 0.25);
+    background: var(--panel);
+}
+
+.developer strong {
+    color: var(--gold);
+}
+
+.developer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.developer a:hover {
+    text-decoration: underline;
+}
+
+
+.about {
+    padding: 60px 25px;
+    margin: 40px auto;
+    max-width: 1100px;
+    text-align: center;
+    background: var(--panel);
+    border: 1px solid rgba(217,168,78,0.25);
+    border-radius: 18px;
+    line-height: 1.9;
+}
+
+.about h2 {
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: var(--mute);
+    margin: 15px auto;
+    max-width: 850px;
+}
+
+.about strong {
+    color: var(--gold);
+}
+
+
+
+/* GOLDEN GLOW ANIMATION */
+#home h1 {
+    animation: goldenGlow 2.5s ease-in-out infinite;
+}
+
+@keyframes goldenGlow {
+    0%, 100% {
+        color: #8c672d;
+        text-shadow: 0 0 3px rgba(217,168,78,0.2);
+    }
+
+    50% {
+        color: #ffd778;
+        text-shadow:
+            0 0 15px rgba(255,215,120,0.9),
+            0 0 35px rgba(217,168,78,0.8);
+    }
+}
+
+    </style>
+</head>
+
+<body>
+<div class="watermark">
+    <img src="logo_HD 1.jpeg" alt="Art Aura Watermark">
+</div>
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="logo">Art <span>Aura</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- ========== HOME ========== -->
+<section id="home" class="hero">
+    <h1>We design your desire</h1>
+
+    <p>
+        Acrylic and MDF supplier. Signboards, interiors,
+        gifts, awards and printing, made to your idea.
+    </p>
+
+    <a class="btn" href="#contact">Get a quote</a>
+</section>
+
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services">
+        <h2>Our services</h2>
+
+        <div class="card-container">
+
+            <!-- Acrylic letters -->
+            <div class="card">
+               <img src="letters_HD.jpeg" alt="Acrylic letters">
+                <h3>Acrylic letters</h3>
+                <p>Glowing and solid letters for shop fronts and offices.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20Acrylic%20letters" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- LED boards -->
+            <div class="card">
+                <img src="led-board_HD.jpeg" alt="LED boards">
+                <h3>LED boards</h3>
+                <p>Bright signs that get your shop noticed after dark.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20LED%20boards" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- 2D and 3D boards -->
+            <div class="card">
+                <img src="3d-board_HD.jpeg" alt="2D and 3D boards">
+                <h3>2D and 3D boards</h3>
+                <p>Name boards with depth, finish and presence.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%202D%20and%203D%20boards" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- ACP works -->
+            <div class="card">
+                <img src="acp_HD.jpeg" alt="ACP works">
+                <h3>ACP works</h3>
+                <p>Clean, weather-ready cladding for building fronts.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20ACP%20works" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- PVC false ceiling -->
+            <div class="card">
+                <img src="ceiling_HD.jpeg" alt="PVC false ceiling">
+                <h3>PVC false ceiling</h3>
+                <p>Neat ceiling designs for homes, shops and offices.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20PVC%20false%20ceiling" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- Customised gifts -->
+            <div class="card">
+                <img src="gifts_HD.jpeg" alt="Customised gifts">
+                <h3>Customised gifts</h3>
+                <p>Mugs, wooden frames and keepsakes made personal.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20Customised%20gifts" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- Medals and trophies -->
+            <div class="card">
+                <img src="trophy_HD.jpeg" alt="Medals and trophies">
+                <h3>Medals and trophies</h3>
+                <p>Acrylic awards for schools, events and companies.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20Medals%20and%20trophies" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+            <!-- ID cards -->
+            <div class="card">
+                <img src="id-card_HD.jpeg" alt="ID cards">
+                <h3>ID cards</h3>
+                <p>Cards and lanyards for staff and students.</p>
+                <a href="https://wa.me/916390311991?text=Hello%20Art%20Aura%2C%20I%20want%20a%20quote%20for%20ID%20cards" target="_blank">
+                    Ask for a quote
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+      <!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Art Aura</h2>
+
+    <p>
+        ✨ WELCOME TO ART AURA! ✨
+    </p>
+
+    <p>
+        Where creativity meets quality and every design
+        tells a unique story!
+    </p>
+
+    <p>
+        Welcome to <strong>Art Aura</strong>, your destination
+        for creative designs, premium signage, customised gifts
+        and professional printing solutions.
+    </p>
+
+    <p>
+        From attractive acrylic letters and LED signboards
+        to beautiful trophies, medals, ID cards and customised
+        gifts, we bring your ideas to life with creativity
+        and perfection.
+    </p>
+
+    <p>
+        💛 Our goal is to provide quality products,
+        beautiful designs and customer satisfaction.
+    </p>
+
+    <p>
+        <strong>ART AURA – Imagine It, Design It, Create It!</strong>
+    </p>
+</section>
+
+
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact">
+        <h2>Contact us</h2>
+
+        <p>Phone: <a href="tel:+916390311991">63903 11991</a></p>
+        <p>Phone: <a href="tel:+916391755991">63917 55991</a></p>
+        <p>Email: <a href="mailto:artauravns@gmail.com">artauravns@gmail.com</a></p>
+        <br>
+
+        <form id="enquiryForm">
+            <input type="text" id="name" placeholder="Your name" required>
+
+            <select id="service">
+                <option>Acrylic letters</option>
+                <option>LED boards</option>
+                <option>2D and 3D boards</option>
+                <option>ACP works</option>
+                <option>PVC false ceiling</option>
+                <option>Customised gifts</option>
+                <option>Medals and trophies</option>
+                <option>ID cards</option>
+                <option>Paper printing</option>
+            </select>
+
+            <textarea id="details" rows="4" placeholder="Size, quantity, other details"></textarea>
+
+            <button class="btn" type="submit">Send on WhatsApp</button>
+        </form>
+    </section>
+
+  
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>© 2026 Art Aura. Acrylic and MDF supplier.</p>
+    </footer>
+
+
+
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // WhatsApp number yahan badlo (91 ke saath)
+        const whatsappNumber = "916390311991";
+
+        const form = document.getElementById("enquiryForm");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const service = document.getElementById("service").value;
+            const details = document.getElementById("details").value;
+
+            const message = "Hello Art Aura, I am " + name + ". I need: " + service + ". " + details;
+
+            window.open("https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message), "_blank");
+        });
+    </script>
+
+
+<div class="developer">
+    <p>Website Developed by <strong>Aman Kumar Verma</strong></p>
+    <p>
+        Contact:
+        <a href="tel:6387948738">6387948738</a>
+    </p>
+</div>
+
+
+</body>
+
+</html>
